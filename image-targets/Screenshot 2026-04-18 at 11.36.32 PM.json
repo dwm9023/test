@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 25,
+    "left": 0,
+    "width": 664,
+    "height": 885,
+    "isRotated": false,
+    "originalWidth": 664,
+    "originalHeight": 936
+  },
+  "imagePath": "image-targets/Screenshot 2026-04-18 at 11.36.32 PM_luminance.png",
+  "metadata": null,
+  "name": "Screenshot 2026-04-18 at 11.36.32 PM",
+  "resources": {
+    "originalImage": "Screenshot 2026-04-18 at 11.36.32 PM_original.png",
+    "croppedImage": "Screenshot 2026-04-18 at 11.36.32 PM_cropped.png",
+    "thumbnailImage": "Screenshot 2026-04-18 at 11.36.32 PM_thumbnail.png",
+    "luminanceImage": "Screenshot 2026-04-18 at 11.36.32 PM_luminance.png"
+  },
+  "created": 1776867307182,
+  "updated": 1776867307182
+}
